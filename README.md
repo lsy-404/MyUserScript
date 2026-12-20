@@ -44,9 +44,9 @@ Due to the different aspects involved, the attribution I left may be different.
 
 ## License
 
-[MIT](/LICENSE)
+[GPL-3.0 under Responsible Source](/LICENSE)
 
-[Anti-Labor Exploitation License](/Additional_LICENSE)
+
 
 ## Disclaimer
 

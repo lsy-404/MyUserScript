@@ -44,9 +44,9 @@
 
 ## License
 
-[MIT](/LICENSE)
+[GPL-3.0 under Responsible Source](/LICENSE)
 
-[Anti-Labor Exploitation License](/Additional_LICENSE)
+
 
 ## 免责声明
 
